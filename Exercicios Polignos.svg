@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="Exercicios Polignos.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.69219276"
+     inkscape:cx="717.28574"
+     inkscape:cy="759.18159"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch70"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop70" />
+    </linearGradient>
+    <linearGradient
+       id="swatch37"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop37" />
+    </linearGradient>
+    <linearGradient
+       id="swatch35"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop35" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       sodipodi:type="star"
+       style="opacity:0.5;fill:#ffaaaa;fill-opacity:0.978852;stroke-width:0.264583"
+       id="path2"
+       inkscape:flatsided="false"
+       sodipodi:sides="5"
+       sodipodi:cx="98.61776"
+       sodipodi:cy="255.33591"
+       sodipodi:r1="39.540997"
+       sodipodi:r2="19.770498"
+       sodipodi:arg1="-0.51554901"
+       sodipodi:arg2="0.11276952"
+       inkscape:rounded="-2.3096971"
+       inkscape:randomized="0"
+       d="m 133.0193,235.8417 c -29.90002,-52.76475 -21.58133,81.98137 -14.75662,21.71899 6.82471,-60.26237 -31.416809,69.21081 9.52584,24.46899 40.94264,-44.74182 -84.637921,4.80856 -25.21604,-7.32285 59.42187,-12.13141 -75.531717,-8.49184 -20.327746,16.62094 55.203976,25.11279 -30.727772,-79.00951 -0.827746,-26.24476 29.900022,52.76475 -15.264357,-74.45905 -22.08907,-14.19668 -6.824714,60.26238 65.647112,-53.63913 24.704464,-8.89731 -40.942644,44.74182 66.097818,-37.52638 6.675945,-25.39497 -59.421876,12.13141 71.299913,45.85871 16.095943,20.74592 -55.203969,-25.11278 56.11506,51.26648 26.21503,-1.49827 z"
+       inkscape:transform-center-x="0.074511668"
+       inkscape:transform-center-y="-0.0044441145" />
+    <path
+       sodipodi:type="star"
+       style="opacity:0.58;fill:#ffaaaa;fill-opacity:0.97885197;stroke:none;stroke-opacity:1;fill-rule:evenodd"
+       id="path3"
+       inkscape:flatsided="false"
+       sodipodi:sides="5"
+       sodipodi:cx="81.416985"
+       sodipodi:cy="162.83397"
+       sodipodi:r1="52.222904"
+       sodipodi:r2="26.111452"
+       sodipodi:arg1="-1.9064349"
+       sodipodi:arg2="-1.2781163"
+       inkscape:rounded="-2.3096971"
+       inkscape:randomized="0"
+       d="m 64.216213,113.52509 c -75.629475,26.38237 101.427127,47.41794 24.73443,24.30784 -76.692693,-23.1101 82.508457,57.18015 34.046537,-6.59515 -48.461918,-63.775301 -13.75443,111.11588 -15.47477,31.03538 -1.72033,-80.0805 -28.885037,96.13984 16.79332,30.34217 45.67836,-65.79768 -109.927834,21.25545 -34.298361,-5.12692 75.629461,-26.38238 -100.360389,2.23754 -23.667697,25.34764 76.692698,23.1101 -54.18471,-97.97929 -5.722787,-34.20399 48.461915,63.7753 -33.141091,-94.756963 -31.420758,-14.67647 1.720333,80.08051 76.439843,-81.809981 30.761485,-16.0123 -45.678352,65.79767 79.878068,-60.800565 4.248601,-34.4182 z"
+       inkscape:transform-center-x="0.38854866"
+       inkscape:transform-center-y="-0.002669093" />
+  </g>
+</svg>
