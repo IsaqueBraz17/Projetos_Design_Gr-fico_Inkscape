@@ -1,1 +1,1 @@
-# Projetos_Design_Gr-fico_Inkscape
+# Projetos Design Gráfico feitos no Inkscape
